@@ -127,7 +127,7 @@ sigma-rule-agent/
 
 ```bash
 
-git clone <your-github-repo-url>
+git clone <https://github.com/ManojKumarSatheesh/sigma-rule-agent.git>
 
 cd sigma-rule-agent
 
