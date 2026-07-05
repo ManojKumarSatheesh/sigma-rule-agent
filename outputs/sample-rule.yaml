@@ -1,0 +1,13 @@
+title: Suspicious use of rundll32.exe
+id: 5a23fe3c-cf4b-4552-b1e9-d7b0d6ed8d12
+status: experimental
+logsource:
+  category: process_creation
+  product: windows
+detection:
+  selection:
+    Image|ends_with: 'rundll32.exe'
+  condition: Selection
+falsepositives: 
+- Legitimate use of rundll32.exe in specific scenarios (e.g. Windows Update)
+level: high
